@@ -1,0 +1,35 @@
+{% if wrapper_class %}
+<div class="{{ wrapper_class|e('html_attr') }}">
+{% endif %}
+
+<table{% if table_class %} class="{{ table_class|e('html_attr') }}"{% endif %}>
+  {% if caption %}
+    <caption>{{ caption|e }}</caption>
+  {% endif %}
+
+  {% if header_cells is not empty %}
+    <thead>
+      <tr>
+        {% for header_cell in header_cells %}
+          <th scope="col">{{ header_cell|e }}</th>
+        {% endfor %}
+      </tr>
+    </thead>
+  {% endif %}
+
+  {% if body_rows is not empty %}
+    <tbody>
+      {% for row in body_rows %}
+        <tr>
+          {% for cell in row %}
+            <td data-th="{{ header_cells[loop.index0]|default('Column ' ~ loop.index)|e('html_attr') }}">{{ cell|e }}</td>
+          {% endfor %}
+        </tr>
+      {% endfor %}
+    </tbody>
+  {% endif %}
+</table>
+
+{% if wrapper_class %}
+</div>
+{% endif %}

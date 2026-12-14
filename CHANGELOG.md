@@ -1,3 +1,14 @@
+# v3.11.0
+## 12/14/2026
+
+1. [](#new)
+    * Added a responsive, accessible table shortcode with Markdown and HTML table support
+    * Added optional table captions, custom classes and responsive wrapper configuration
+    * Added table shortcode documentation and examples to the demo content
+2. [](#improved)
+    * Updated blueprint validation settings for Grav 2 / Admin Next compatibility
+    * Corrected language API usage and JSON-LD values for Grav 1.7 and Grav 2
+
 # v3.10.1
 ## 11/03/2026
 

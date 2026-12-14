@@ -1,5 +1,5 @@
 form:
-  validation: loose
+  validation: false
   fields:
 
     custommenus.enabled:

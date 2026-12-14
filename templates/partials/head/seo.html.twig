@@ -83,13 +83,13 @@
   headline: title|e,
   image: image ? (uri.base ~ image.url) : '',
   datePublished: page.date|date('c'),
-  inLanguage: grav.language.getActive ?: 'es',
+  inLanguage: lang,
   wordCount: page.content|wordcount,
   author: {
     '@type': 'Person',
     name: page.taxonomy.author[0] ?? 'Unknown',
   },
-  description: description,
+  description: meta_description|striptags|trim,
 }|json_encode(constant('JSON_UNESCAPED_UNICODE') b-or constant('JSON_UNESCAPED_SLASHES'))|raw }}
 </script>
 

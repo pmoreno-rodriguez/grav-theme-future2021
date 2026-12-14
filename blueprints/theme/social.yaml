@@ -1,5 +1,5 @@
 form:
-  validation: loose
+  validation: false
   fields:
     social_section:
       type: section

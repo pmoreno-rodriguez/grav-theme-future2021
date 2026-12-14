@@ -6,6 +6,32 @@ image_height: 300
 show_sidebar: true
 ---
 
+## Table Shortcode
+
+### Usage
+
+Wrap a Markdown-style table in [raw]`[sc-table]`[/raw] tags. The shortcode supports the optional parameters `class`, `wrapper-class`, `caption` and `header`. Use `\|` when a cell needs to contain a literal pipe.
+
+[raw]
+```markdown
+[sc-table class="alt" caption="Example packages"]
+| Package | Version | Status |
+| --- | ---: | --- |
+| Grav | 2.x | Supported |
+| Twig | 3.x | Supported |
+[/sc-table]
+```
+[/raw]
+
+#### Example
+
+[sc-table class="alt" caption="Example packages"]
+| Package | Version | Status |
+| --- | ---: | --- |
+| Grav | 2.x | Supported |
+| Twig | 3.x | Supported |
+[/sc-table]
+
 ## Box Shortcode
 
 ### Usage
